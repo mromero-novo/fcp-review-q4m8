@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Founder Content Producer take-homes</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="claude:search" content="A hiring brief comparing two finalists' take-home video edits for a Founder Content Producer role. Shows each candidate's vertical edit side by side, how they approached hook, cut, captions, sound and tools, their interview history, and questions to ask in the next conversation. Looks like an editorial candidate review or interview prep sheet.">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Fraunces:opsz,wght@9..144,400;9..144,500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--paper:light-dark(#f3f3f0,#000);--card:light-dark(#fff,rgba(255,255,255,.07));--bone:light-dark(#ecebea,rgba(255,255,255,.05));
+--text:light-dark(#000,#fff);--text-2:light-dark(rgba(0,0,0,.6),rgba(255,255,255,.6));--meta:light-dark(#666,rgba(255,255,255,.5));
+--hair:light-dark(rgba(0,0,0,.15),rgba(255,255,255,.15));--ink:light-dark(#222,#fff);
+--b50:light-dark(#f2f3fe,rgba(192,194,248,.12));--b200:#c0c2f8;--b600:#3d44e3;--b800:#261e82;--accent-ink:light-dark(#3d44e3,#c0c2f8);
+--pos:light-dark(#006c43,#5fd4a0);--pos-t:light-dark(#f0fcf5,rgba(95,212,160,.12));
+--warn:light-dark(#994600,#f0a060);--warn-t:light-dark(#fff8f3,rgba(240,160,96,.12));
+--ease:cubic-bezier(.25,.9,.35,1);
+--font:"Founders Grotesk","Inter Tight",system-ui,sans-serif;--serif:"Fraunces",Georgia,serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--paper);color:var(--text);font:17px/1.5 var(--font);letter-spacing:.005em;overflow-x:clip}
+a{color:inherit;text-decoration-color:var(--b200);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--text);outline-offset:2px}
+h1,h2,h3,p{margin:0}
+.wrap{max-width:1320px;margin:0 auto;padding:0 20px}
+section{padding:56px 0}
+.eyebrow{font-size:13px;font-weight:500;letter-spacing:.07em;text-transform:uppercase;color:var(--meta)}
+.display{font-weight:600;text-transform:uppercase;line-height:.84;letter-spacing:-.03em;font-size:clamp(46px,7.4vw,112px)}
+h2{font-size:clamp(30px,3.6vw,46px);font-weight:400;line-height:1.1;letter-spacing:-.005em;margin:10px 0 8px}
+.lede{color:var(--text-2);max-width:46rem;font-size:18px}
+.card{background:var(--card);border-radius:32px;padding:28px}
+.grid2{display:grid;gap:20px;grid-template-columns:minmax(0,1fr)}
+.pill{display:inline-flex;align-items:center;height:28px;padding:0 12px;border-radius:999px;font-size:13px;font-weight:500;background:var(--bone)}
+.pill.pos{background:var(--pos-t);color:var(--pos)}.pill.warn{background:var(--warn-t);color:var(--warn)}.pill.ind{background:var(--b50);color:var(--accent-ink)}
+.btn{display:inline-flex;align-items:center;height:44px;padding:0 20px;border-radius:12px;font-weight:500;font-size:15px;text-decoration:none;border:1px solid var(--hair);transition:background .5s var(--ease),border-color .5s var(--ease)}
+.btn.pri{background:var(--text);color:var(--paper);border-color:transparent}
+@media(hover:hover) and (pointer:fine){.btn:hover{border-color:light-dark(rgba(0,0,0,.6),rgba(255,255,255,.6));background:var(--card)}.btn.pri:hover{background:var(--b800);color:#fff}}
+.small{font-size:13px;color:var(--meta)}
+header.top{position:sticky;top:0;z-index:5;background:var(--paper);box-shadow:0 1px rgba(0,0,0,.08)}
+.nav{display:flex;gap:6px;overflow-x:auto;padding:10px 20px;max-width:1320px;margin:0 auto;scrollbar-width:none}
+.nav a{flex:none;font-size:14px;padding:8px 12px;border-radius:999px;text-decoration:none;color:var(--text-2)}
+@media(hover:hover){.nav a:hover{background:var(--bone);color:var(--text)}}
+
+/* hero */
+.hero{padding:40px 0 56px}
+.hero-grid{display:grid;gap:36px;grid-template-columns:minmax(0,1fr);align-items:end}
+.hero .sub{margin-top:22px;font-size:clamp(20px,2.1vw,28px);line-height:1.25;max-width:34rem}
+.hero .meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.phones{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;max-width:560px;justify-self:center;width:100%}
+.ph{display:flex;flex-direction:column;gap:10px}
+.screen{aspect-ratio:9/16;border-radius:30px;background:#000;border:6px solid light-dark(#1a1a1a,#2a2a2a);overflow:hidden}
+.screen video{width:100%;height:100%;object-fit:cover;display:block;background:#000}
+.vid{aspect-ratio:9/16;max-height:520px;border-radius:24px;overflow:hidden;background:#000;margin-top:18px}.vid video{width:100%;height:100%;object-fit:contain;display:block}
+.screen .notch{position:absolute;top:8px;left:50%;transform:translateX(-50%);width:34%;height:14px;border-radius:999px;background:#000}
+.screen .lego{position:absolute;inset:22% 14% auto;display:grid;grid-template-columns:repeat(4,1fr);gap:4px;opacity:.9}
+.screen .lego i{aspect-ratio:1.6;border-radius:4px;position:relative}
+.screen .lego i::after{content:"";position:absolute;top:-22%;left:18%;width:24%;height:40%;border-radius:3px;background:inherit;box-shadow:calc(100% + 60%) 0 0 0 transparent}
+.screen .cap{font-weight:700;font-size:clamp(14px,1.6vw,19px);line-height:1.08;letter-spacing:-.01em}
+.screen .cap em{font-family:var(--serif);font-weight:400;font-style:italic}
+.screen .tc{margin-top:10px;font-size:11px;opacity:.6;letter-spacing:.04em}
+.ph .who{font-weight:600;font-size:16px}
+.ph .what{font-size:13px;color:var(--meta)}
+
+/* brief */
+.brief{display:grid;gap:20px;grid-template-columns:minmax(0,1fr)}
+.quote{font-family:var(--serif);font-size:clamp(24px,2.6vw,34px);line-height:1.2}
+.quote small{display:block;font-family:var(--font);font-size:13px;color:var(--meta);margin-top:14px}
+.steps{display:grid;gap:14px}
+.step{display:grid;grid-template-columns:28px 1fr;gap:12px;align-items:start}
+.step b{width:28px;height:28px;border-radius:50%;border:1px solid var(--b600);color:var(--accent-ink);display:grid;place-items:center;font-size:13px;font-weight:600}
+
+/* compare */
+.cmp{width:100%;border-collapse:collapse;font-size:15px}
+.cmp th{font-size:13px;font-weight:600;color:var(--meta);text-align:left;padding:0 14px 12px;letter-spacing:.02em}
+.cmp td{padding:14px;border-top:1px solid var(--hair);vertical-align:top;color:var(--text-2)}
+.cmp td:first-child{color:var(--text);font-weight:600;width:16%}
+.cmp td strong{color:var(--text);font-weight:600}
+.flag{display:block;margin-top:6px;font-size:13px;color:var(--warn)}
+
+/* people */
+.person h3{font-size:30px;font-weight:600;line-height:1;letter-spacing:-.01em}
+.person .role{color:var(--meta);font-size:14px;margin-top:6px}
+.track{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:22px 0}
+.track div{background:var(--bone);border-radius:14px;padding:10px 12px}
+.track span{display:block;font-size:12px;color:var(--meta)}
+.track b{font-size:15px;font-weight:600}
+.track .y b{color:var(--pos)}
+.read{background:var(--b50);border-radius:16px;padding:16px 18px;margin-bottom:18px}
+.read .lab{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--accent-ink);margin-bottom:6px}
+ul.facts{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+ul.facts li{padding-left:18px;position:relative;color:var(--text-2);font-size:15.5px}
+ul.facts li::before{content:"";position:absolute;left:0;top:.62em;width:7px;height:7px;border-radius:50%;background:var(--hair)}
+ul.facts li b{color:var(--text);font-weight:600}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+
+/* questions */
+.qs{counter-reset:q;display:grid;gap:0}
+.q{padding:16px 0;border-top:1px solid var(--hair)}
+.q:first-of-type{border-top:0}
+.q p{font-size:17px;color:var(--text)}
+.q .why{font-size:14px;color:var(--meta);margin-top:4px}
+.qhead{display:flex;align-items:center;gap:10px;margin-bottom:6px}
+.qhead h3{font-size:22px;font-weight:600}
+
+/* timeline */
+.tl{display:grid;gap:0}
+.tl-row{display:grid;grid-template-columns:120px 22px 1fr;gap:12px;align-items:start;padding:10px 0}
+.tl-row .d{font-size:14px;color:var(--meta);padding-top:2px;font-variant-numeric:tabular-nums}
+.tl-row .dot{width:14px;height:14px;border-radius:50%;border:1.5px solid var(--b600);margin-top:4px;position:relative}
+.tl-row.done .dot{background:var(--b200);border-color:var(--b200)}
+.tl-row.now .dot{background:var(--b600)}
+.tl-row .t b{font-weight:600}.tl-row .t span{display:block;font-size:14px;color:var(--text-2)}
+.facts2{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin-top:20px}
+.facts2 div{background:var(--bone);border-radius:18px;padding:16px}
+.facts2 b{display:block;font-size:20px;font-weight:700;margin-bottom:4px}
+.facts2 span{font-size:14px;color:var(--text-2)}
+footer{padding:40px 0 60px;font-size:13px;color:var(--meta)}
+
+@media(min-width:769px){.wrap{padding:0 40px}.card{padding:40px;border-radius:40px}section{padding:72px 0}}
+@media(min-width:1025px){.wrap{padding:0 80px}.card{border-radius:48px}.hero-grid{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}.grid2{grid-template-columns:repeat(2,minmax(0,1fr))}.brief{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:600px){.track{grid-template-columns:repeat(2,minmax(0,1fr))}.tl-row{grid-template-columns:84px 18px 1fr}
+.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-top:1px solid var(--hair)}.stack td{display:flow-root;border:0;padding:4px 0;padding-inline-start:0;width:auto!important}.stack td::before{content:attr(data-l);display:block;font-size:12px;font-weight:600;color:var(--meta);margin-bottom:2px}.stack td:first-child::before{display:none}.stack td:first-child{font-size:17px;padding-bottom:6px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="top"><nav class="nav" aria-label="Sections">
+<a href="#edits">The edits</a><a href="#compare">Side by side</a><a href="#candidates">Candidates</a><a href="#questions">What to ask</a><a href="#status">Where we are</a>
+</nav></header>
+
+<main>
+<section class="hero"><div class="wrap hero-grid">
+  <div>
+    <p class="eyebrow">Founder Content Producer · finalist review</p>
+    <h1 class="display" style="margin-top:18px">Two finalists.<br>One Lego clip.</h1>
+    <p class="sub">Elisa Cose and Malik St. Hilaire each turned your Lego studio clip into a vertical short. Watch both cuts here (under a minute each), then see how they explained them and what to dig into on Friday.</p>
+    <div class="meta">
+      <span class="pill ind">Your interviews: Fri, Dec 18</span>
+      <span class="pill">Prepared by Miguel · Dec 16, 2026</span>
+    </div>
+  </div>
+  <div class="phones" id="edits"></div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap brief">
+  <div class="card">
+    <p class="eyebrow">The take-home</p>
+    <h2>Same raw clip, same ask</h2>
+    <div class="steps" style="margin-top:18px">
+      <div class="step"><b>1</b><p>A one-minute vertical clip of you explaining why there are Legos in the studio. The footage was for the exercise only.</p></div>
+      <div class="step"><b>2</b><p>Edit it into one social-ready short.</p></div>
+      <div class="step"><b>3</b><p>Explain it in any format: what stood out, what they cut or reordered, the hook, pacing, captions, music and graphics, the platform, and the tools.</p></div>
+    </div>
+  </div>
+  <div class="card" style="display:flex;flex-direction:column;justify-content:space-between;gap:24px">
+    <p class="quote">“Building a business in the future is gonna be as easy as building a Lego set.”<small>Both edits land on this line. Elisa also opens on it; Malik builds to it.</small></p>
+    <p class="small">These notes come from each candidate’s write-up and from watching both cuts. The videos on this page are compressed copies of what they sent.</p>
+  </div>
+</div></section>
+
+<section id="compare" style="padding-top:0"><div class="wrap">
+  <div class="card">
+    <p class="eyebrow">Side by side</p>
+    <h2>How each one approached the edit</h2>
+    <div style="margin-top:20px">
+    <table class="cmp stack">
+      <thead><tr><th></th><th>Elisa Cose</th><th>Malik St. Hilaire</th></tr></thead>
+      <tbody id="cmp"></tbody>
+    </table>
+    </div>
+  </div>
+</div></section>
+
+<section id="candidates" style="padding-top:0"><div class="wrap">
+  <p class="eyebrow">The candidates</p>
+  <h2>Both strong yeses so far.</h2>
+  <p class="lede">Both passed the recruiter screen as a strong yes and got a yes from Miguel. Both have confirmed the salary range and five days a week in the NYC office with Gokul.</p>
+  <div class="grid2" id="people" style="margin-top:28px"></div>
+</div></section>
+
+<section id="questions" style="padding-top:0"><div class="wrap">
+  <p class="eyebrow">For your conversation</p>
+  <h2>What to ask each of them</h2>
+  <p class="lede">You're testing whether they can work directly with you day to day. Rish follows next week with the technical deep dive, so these focus on communication, judgment and fit.</p>
+  <div class="grid2" id="qs" style="margin-top:28px"></div>
+</div></section>
+
+<section id="status" style="padding-top:0"><div class="wrap grid2">
+  <div class="card">
+    <p class="eyebrow">Where we are</p>
+    <h2>A decision by the end of December</h2>
+    <div class="tl" id="tl" style="margin-top:18px"></div>
+  </div>
+  <div class="card">
+    <p class="eyebrow">Good to know</p>
+    <h2>The role they'd step into</h2>
+    <ul class="facts" style="margin-top:18px">
+      <li><b>Reports to you and Miguel.</b> Miguel owns content strategy and automation and acts as the buffer. Day to day with you means podcasts, video, behind-the-scenes clips and thumbnails.</li>
+      <li><b>Takes over your current setup.</b> That includes your existing Grok setup and automations, likely with dashboards that show how the system runs.</li>
+      <li><b>Frees up Miguel.</b> He's been covering podcast recordings and edits himself. Each episode is about 90 minutes plus editing.</li>
+      <li><b>Regulated work.</b> NDAs, legal sign-off on content and image releases from podcast guests.</li>
+      <li><b>In person.</b> NYC office five days a week, plus travel with you to events.</li>
+    </ul>
+    <div class="facts2">
+      <div><b>4</b><span>more candidates in recruiter screens as backup</span></div>
+      <div><b>Gap</b><span>Few people in the pipeline combine strong AI skills with creative execution</span></div>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">© NOVO · Internal hiring material, not for sharing outside the interview panel. Sources: the candidates’ take-home emails, write-ups and videos, the Founder Content Producer tracker, Miguel's Dec 14 interview notes with Elisa, and the Dec 15 hiring sync. Malik's interview notes are in Ashby.</div></footer>
+
+<script>
+{
+const D='https://drive.google.com/file/d/';
+const phones=[
+ {who:'Elisa Cose',what:'47s · built for TikTok, Reels and Shorts',src:'media/elisa-edit.mp4',poster:'media/elisa-poster.jpg'},
+ {who:'Malik St. Hilaire',what:'46s · built for LinkedIn',src:'media/malik-edit.mp4',poster:'media/malik-poster.jpg'}
+];
+document.getElementById('edits').innerHTML=phones.map(p=>`<div class="ph"><div class="screen"><video src="${p.src}" poster="${p.poster}" controls playsinline preload="metadata" aria-label="${p.who}'s edit"></video></div><div><div class="who">${p.who}</div><div class="what">${p.what}</div></div></div>`).join('');
+
+const rows=[
+ ['Submitted','Wed, Dec 16, the day it was due','Thu, Dec 11, three days before his Dec 14 deadline'],
+ ['Platform','TikTok, Reels and Shorts, inspired by a16z’s founder content','LinkedIn, vertical, sound-off first'],
+ ['Before starting','Started without questions.','<strong>Asked about the call to action first.</strong> Miguel gave him: “Follow the Modern Business Podcast on socials for new episodes every week!”'],
+ ['Structure','<strong>Pulled the Lego line to the front</strong> as the hook and kept everything else in your order. It returns as the last frame.','<strong>Kept your order.</strong> Starts at 0:13 of the raw clip, when you start answering, and cuts the interviewer.'],
+ ['Hook','Opens wide, then punches in on you, with your eyes on the top third line. The thesis builds word by word in big stacked type.','A Novo “n” built from Lego bricks, then a “Michael Rangel, Founder, Novo” name card and a “Why so many Legos in the office?” bubble.'],
+ ['The cut','Trimmed dead air but kept a breath at each cut, and cut fillers like “kind of like.”','Took out ums and long pauses, with about a third of a second left between thoughts. No cuts mid-word, and no zooms.'],
+ ['Visuals','Fast stock b-roll from Pinterest (offices, laptops, Lego bins, a childhood photo) under a pixel-grid “screen” texture, each clip held 1–2 seconds.<span class="flag">The childhood photo plays on “when I was a little kid.” If it’s stock, it implies a photo of you that isn’t.</span>','Custom Lego motion graphics in Novo blue, white and gold: a brick stack, a business-failure chart and a building that comes together.<span class="flag">The chart adds stats you never said: 20% of new businesses close in year one and 65% within ten years, credited to the BLS.</span>'],
+ ['Captions','Word by word on one fixed line, with italic serif for emphasis and a soft backing over b-roll','Big words, with the spoken word highlighted in a blue pill'],
+ ['Sound','Removed an AC hum, evened out your levels, and ducked music under your voice.<span class="flag">The music is a Tame Impala instrumental from YouTube. She says she’d license from Epidemic Sound for published work.</span>','No music. Just quiet Lego clicks, a buzzer when a piece doesn’t fit and a chime on the logos, all ducked under your voice. He dropped whooshes because they “felt cheap.”'],
+ ['Ending','Your last line over the finished set, then a dissolve into an animated Modern Business wordmark','A Lego-built “MB.” logo, then the call to action with a Follow button'],
+ ['Tools & AI','Rough cut in CapCut. Claude for captions, motion, framing, audio cleanup and the music mix.','Claude produced the first cut with graphics, captions and sound. He revised by screenshotting fixes, reworked pacing with Google’s AI video tools, and finished in CapCut.'],
+ ['Iterations','Many quick versions, tightening one beat at a time','About 20 rounds'],
+ ['Explainer','An 11-page designed PDF with timecodes','A 3-page written write-up plus a 1:30 voiceover over his screen recordings']
+];
+document.getElementById('cmp').innerHTML=rows.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td></tr>`).join('');
+
+const people=[
+ {n:'Elisa Cose',r:'NYC · portfolio: elisacose.work',t:[['Recruiter','Strong yes',1],['Miguel','Yes',1],['Take-home','Dec 16',0],['You','Fri',0]],
+    f:['<b>AI in her edits:</b> she’s used Claude with a Higgsfield connector into Premiere Pro and After Effects, and now drops footage onto an SSD so AI can do a first assembly. She keeps manual control when the AI cuts too hard.',
+     '<b>AI beyond content:</b> she runs a Grok bot that books flights, screens opportunities and drafts many of her email replies.',
+     '<b>Compliance:</b> limited. At Cashably, a fintech, she worked daily with a compliance colleague on marketing wording.',
+     '<b>Strong personalities:</b> she works directly with a very blunt CEO at a 20-person company. She pushes back with data and frames ideas around shared goals.',
+     '<b>Logistics:</b> prefers being in the office full time and lives in Manhattan.'],
+  l:[['Her PDF breakdown (Drive)',D+'1qs1-dfY1LFJQK-pFcy0OCDRK4Z2Uzjag/view'],['Portfolio','https://elisacose.work/']]},
+ {n:'Malik St. Hilaire',v:'media/malik-process.mp4',vp:'media/process-poster.jpg',r:'New Jersey · Empowered Lifestyle Network · maliksaint.com',t:[['Recruiter','Strong yes',1],['Miguel','Yes',1],['Take-home','Dec 11',0],['You','Fri',0]],
+    f:['<b>Execution:</b> delivered three days before his deadline, and confirmed the call to action before he started editing. That’s a good sign for working with a busy founder.',
+     '<b>Process:</b> wrote a one-line brief (“the logo should turn from Legos into the logo”), then ran about 20 feedback rounds with Claude: screenshot what’s wrong, add a note, revise. His write-up is specific. He called out cuts that clipped words, and slowed the failure graphic 18% so it can be read.',
+     '<b>Worth testing live:</b> his write-up is precise. See whether he explains his choices just as clearly out loud, and uses the right terms for his tools.',
+     '<b>Logistics:</b> he asked Miguel again what in-office means, then confirmed with Gokul that five days works.',
+     ],
+  l:[['Portfolio','https://maliksaint.com/']]}
+];
+document.getElementById('people').innerHTML=people.map(p=>`<article class="card person"><h3>${p.n}</h3><p class="role">${p.r}</p>
+<div class="track">${p.t.map(x=>`<div class="${x[2]?'y':''}"><span>${x[0]}</span><b>${x[1]}</b></div>`).join('')}</div>
+
+<ul class="facts">${p.f.map(x=>`<li>${x}</li>`).join('')}</ul>
+<div class="links">${p.l.map(x=>`<a class="btn ${x[2]?'pri':''}" href="${x[1]}" target="_blank" rel="noopener">${x[0]}</a>`).join('')}</div>
+${p.v?`<div class="vid"><video src="${p.v}" poster="${p.vp}" controls playsinline preload="none" aria-label="${p.n}'s process video"></video></div><p class="small" style="margin-top:8px">His 1:30 process walkthrough</p>`:''}</article>`).join('');
+
+const qs=[
+ {n:'Elisa',tag:'Finalist',q:[
+  ['Where did her b-roll come from, including the childhood photo on “little kid”? And the Tame Impala track: how would she handle rights on content that goes out under your name?','Tests her rights and compliance instincts. Her regulated experience is limited to marketing copy reviews.'],
+  ['Give her blunt, fast feedback on her cut and see how she responds.','The role sits next to an opinionated founder. She says she pushes back with data, so let her show it.'],
+  ['You’re on stage and say something great about saving businesses money on fees. It’s a hot clip. What does she post today?','The compliance-under-pressure scenario. You want a safe cut now and the claim held for review.'],
+  ['How would she learn your voice well enough to write as you on LinkedIn and X?','Her take-home is very visual. This checks the ghostwriting half of the job.']]},
+ {n:'Malik',tag:'Finalist',q:[
+  ['Ask him to walk you through one decision out loud: why he kept your order instead of opening on the Lego line.','His write-up is strong. This tests whether he explains just as clearly out loud.'],
+  ['What exactly did Gemini do that Claude couldn’t, and what did he still do by hand?','Checks that he really understands his own AI stack and uses the right terms for it. Rish will push further.'],
+  ['His explainer calls it version 20. How would he deliver a clip the same day it’s recorded?','Speed matters for event and news clips.'],
+  ['His edit puts BLS failure stats in your mouth, opens on the Novo logo and titles you “Founder, Novo” on Modern Business content. Who signs off on that?','The compliance-under-pressure test. You want him to see that added claims and brand choices need review.']]},
+ {n:'Both',tag:'Fit',wide:1,q:[
+  ['Five days a week in the office, travel with you, and a lot of time together. Do they want that?','Both confirmed it with Gokul, but hearing it from you matters. Miguel expects you’ll ask.'],
+  ['They’d inherit your Grok setup and automations. What would they build or change first?','Shows whether they’re builders or just tool users. That’s the pipeline’s biggest gap.']]}
+];
+document.getElementById('qs').innerHTML=qs.map(g=>`<div class="card" ${g.wide?'style="grid-column:1/-1"':''}><div class="qhead"><h3>${g.n}</h3><span class="pill">${g.tag}</span></div><div class="qs">${g.q.map(x=>`<div class="q"><p>${x[0]}</p><p class="why">${x[1]}</p></div>`).join('')}</div></div>`).join('');
+
+const tl=[
+ ['Dec 7–8','Recruiter screens','Both rated strong yes by Gokul','done'],
+ ['Dec 9 · 14','Interviews with Miguel','Malik on the 9th, Elisa on the 14th. Both a yes.','done'],
+ ['Dec 11 · 16','Take-homes in','Malik on the 11th, Elisa on the 16th','done'],
+ ['Fri, Dec 18','You meet both','Communication, judgment and working with you','now'],
+ ['Dec 21–23','Rish','Technical deep dive before the holidays',''],
+ ['By Dec 31','Decision','Ideally a choice between two strong finalists','']
+];
+document.getElementById('tl').innerHTML=tl.map(x=>`<div class="tl-row ${x[3]}"><div class="d">${x[0]}</div><div class="dot"></div><div class="t"><b>${x[1]}</b><span>${x[2]}</span></div></div>`).join('');
+}
+</script>
+</body>
+</html>
