@@ -156,7 +156,7 @@ footer{padding:40px 0 60px;font-size:13px;color:var(--meta)}
 <section class="hero" style="padding-bottom:36px"><div class="wrap">
   <p class="eyebrow">Founder Content Producer · final round</p>
   <h1 class="display" style="margin-top:18px">Elisa Cose.<br>Rares’s round.</h1>
-  <p class="sub">Michael met Elisa on Dec 18 and came out a strong yes. She’s the one finalist still in the process. Below: her take-home edit, her slide breakdown, what we know so far, and questions for your conversation. They lean into how she builds with AI.</p>
+  <p class="sub">Michael met Elisa on Dec 18 and came out a strong yes. She’s the one finalist still in the process. Below: her take-home edit, her slide breakdown, and what we know so far. At the bottom are a few optional sample questions, if you want them.</p>
   <div class="meta"><span class="pill ind">Your interview: Mon, Dec 21 · 10:00–10:30 AM ET</span><span class="pill">Prepared by Miguel · Dec 21, 2026</span></div>
 </div></section>
 
@@ -191,6 +191,7 @@ footer{padding:40px 0 60px;font-size:13px;color:var(--meta)}
     </div>
   </div>
 </div></section>
+<div id="qsec"></div>
 </main>
 
 <footer><div class="wrap">© NOVO · Internal hiring material, not for sharing outside the interview panel. Sources: Elisa’s take-home email, slides and video, the Founder Content Producer tracker, Miguel’s Dec 14 interview notes, the Dec 15 hiring sync and the Dec 18 hiring thread.</div></footer>
@@ -229,7 +230,6 @@ document.getElementById('elisa').innerHTML=`<section style="padding-top:0"><div 
    <ul class="facts">${p.f.map(x=>`<li>${x}</li>`).join('')}</ul>
    <div class="links">${p.l.map(x=>`<a class="btn" href="${x[1]}" target="_blank" rel="noopener">${x[0]}</a>`).join('')}</div></article>
  </div></div></section>
- <section style="padding-top:0"><div class="wrap"><div class="card"><div class="qhead"><h3>What to ask Elisa</h3><span class="pill ind">AI and systems</span></div><div class="qs">${qHTML(p.q)}</div></div></div></section>
  <section style="padding-top:0"><div class="wrap"><div class="card">
    <p class="eyebrow">Her explainer</p><h2>Her breakdown, slide by slide</h2>
    <p class="lede">All 11 slides she sent with her edit. Swipe, use the arrows, or press ← and → on your keyboard.</p>
@@ -237,6 +237,9 @@ document.getElementById('elisa').innerHTML=`<section style="padding-top:0"><div 
     <div class="track2" id="track2">${caps.map((c,i)=>`<figure class="slide"><img src="media/elisa-slides/s-${String(i+1).padStart(2,'0')}.jpg" alt="Elisa's slide ${i+1}: ${c}" loading="${i<2?'eager':'lazy'}"><figcaption>${i+1}. ${c}</figcaption></figure>`).join('')}</div>
     <div class="carbar"><span class="n" id="carn">1 / ${caps.length}</span><button class="cbtn" id="prev" aria-label="Previous slide">←</button><button class="cbtn" id="next" aria-label="Next slide">→</button></div>
    </div></div></div></section>`;
+
+document.getElementById('qsec').innerHTML=`<section style="padding-top:0"><div class="wrap"><div class="card"><div class="qhead"><h3>Sample questions</h3><span class="pill">Optional</span></div>
+ <p class="lede" style="font-size:16px;margin-bottom:10px">Suggestions only. None of these are required, so use any, all or none. Most lean technical, in case you want to dig into how she builds with AI.</p><div class="qs">${qHTML(p.q)}</div></div></div></section>`;
 
 const rows=[
  ['Submitted','Wed, Dec 16, the day it was due. Edit plus an 11-slide breakdown with timecodes.'],
