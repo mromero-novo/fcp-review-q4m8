@@ -156,7 +156,7 @@ footer{padding:40px 0 60px;font-size:13px;color:var(--meta)}
 <section class="hero" style="padding-bottom:36px"><div class="wrap">
   <p class="eyebrow">Founder Content Producer · final round</p>
   <h1 class="display" style="margin-top:18px">Elisa Cose.<br>Rares’s round.</h1>
-  <p class="sub">Elisa is the one finalist still in the process after Michael’s interview on Dec 18. Below: her take-home edit, her slide breakdown, what we know so far, and questions for your technical deep dive.</p>
+  <p class="sub">Michael met Elisa on Dec 18 and came out a strong yes. She’s the one finalist still in the process. Below: her take-home edit, her slide breakdown, what we know so far, and questions for your conversation. They lean into how she builds with AI.</p>
   <div class="meta"><span class="pill ind">Your interview: Mon, Dec 21 · 10:00–10:30 AM ET</span><span class="pill">Prepared by Miguel · Dec 21, 2026</span></div>
 </div></section>
 
@@ -187,7 +187,7 @@ footer{padding:40px 0 60px;font-size:13px;color:var(--meta)}
       <li><b>In person.</b> NYC office five days a week, plus travel with Michael to events.</li>
     </ul>
     <div class="facts2">
-      <div><b>The gap</b><span>Few people in the pipeline combine strong AI skills with creative execution. That’s what this round checks.</span></div>
+      <div><b>The gap</b><span>Few people in the pipeline combine strong AI skills with creative execution. Her AI work is the part most worth probing.</span></div>
     </div>
   </div>
 </div></section>
@@ -199,8 +199,9 @@ footer{padding:40px 0 60px;font-size:13px;color:var(--meta)}
 {
 const p={n:'Elisa Cose',r:'NYC · portfolio: elisacose.work',vid:'media/elisa-edit.mp4',poster:'media/elisa-poster.jpg',len:'47s · built for TikTok, Reels and Shorts',
   lede:'She pulled Michael’s Lego line to the front as the hook, then cut fast stock b-roll under word-by-word captions and a music bed.',
-  t:[['Recruiter','Strong yes',1],['Miguel','Yes',1],['Michael','Advanced',1],['Rares','Today',0]],
-  f:['<b>AI in her edits:</b> she’s used Claude with a Higgsfield connector into Premiere Pro and After Effects, and now drops footage onto an SSD so AI can do a first assembly. She keeps manual control when the AI cuts too hard.',
+  t:[['Recruiter','Strong yes',1],['Miguel','Yes',1],['Michael','Strong yes',1],['Rares','Today',0]],
+  f:['<b>Already a Novo customer:</b> by coincidence, she banks with Novo. She knows the product from the customer side.',
+     '<b>AI in her edits:</b> she’s used Claude with a Higgsfield connector into Premiere Pro and After Effects, and now drops footage onto an SSD so AI can do a first assembly. She keeps manual control when the AI cuts too hard.',
      '<b>AI beyond content:</b> she runs a Grok bot that books flights, screens opportunities and drafts many of her email replies.',
      '<b>Take-home tools:</b> rough cut in CapCut, then Claude for captions, motion, framing, audio cleanup and the music mix. Many quick versions, tightening one beat at a time.',
      '<b>Compliance:</b> limited. At Cashably, a fintech, she worked daily with a compliance colleague on marketing wording.',
@@ -213,6 +214,7 @@ const p={n:'Elisa Cose',r:'NYC · portfolio: elisacose.work',vid:'media/elisa-ed
      ['You’d inherit Michael’s Grok setup and automations, plus dashboards for how it runs. What would you look at first, and what would you build or change in your first 30 days?','Shows how she approaches someone else’s system, and whether she thinks in measurable outputs.'],
      ['In the take-home, Claude did captions, motion, framing, audio cleanup and the music mix. Pick one: what did you ask it for, and what did you fix after?','Grounds her AI claims in work we’ve actually seen.'],
      ['Her b-roll came from Pinterest and the music is a Tame Impala track from YouTube. How would you set up a content pipeline so everything is licensed and goes through legal sign-off before it posts?','The job is regulated. She says she’d license from Epidemic Sound for published work. See whether she can build that check into the system.'],
+     ['You already bank with Novo. What works for you, what doesn’t, and how would you tell that story in content?','She’s the audience we make content for. See whether she can turn her own experience into ideas.'],
      ['Michael says something great on stage at an event. Walk me from the phone footage to a posted clip the same day.','Speed and judgment together: a fast, safe cut now, with any claims held for review.']]};
 
 const caps=['Cover','Built around one line','The hook: starting on his best line','The cut: cutting the dead air','B-roll that looks like her screen','Captions for people on mute','Sound: music under his voice','The ending: Lego line, then the logo','Platform: TikTok, Reels and Shorts','Tools: CapCut, then Claude','Thank you'];
@@ -250,7 +252,7 @@ const rows=[
 ];
 document.getElementById('cmp').innerHTML=rows.map(r=>`<tr><td>${r[0]}</td><td data-l="Elisa">${r[1]}</td></tr>`).join('');
 
-const tl=[['Dec 7–8','Recruiter screen','Rated strong yes by Gokul','done'],['Dec 14','Interview with Miguel','A yes','done'],['Dec 16','Take-home in','Edit plus 11-slide breakdown','done'],['Fri, Dec 18','Michael','Advanced to the final round','done'],['Mon, Dec 21','Rares','Technical deep dive · 10:00–10:30 AM ET','now'],['By Dec 31','Decision','Other candidates stay in recruiter screens as backup','']];
+const tl=[['Dec 7–8','Recruiter screen','Rated strong yes by Gokul','done'],['Dec 14','Interview with Miguel','A yes','done'],['Dec 16','Take-home in','Edit plus 11-slide breakdown','done'],['Fri, Dec 18','Michael','Strong yes. He liked her.','done'],['Mon, Dec 21','Rares','Final conversation · 10:00–10:30 AM ET','now'],['By Dec 31','Decision','Other candidates stay in recruiter screens as backup','']];
 document.getElementById('tl').innerHTML=tl.map(x=>`<div class="tl-row ${x[3]}"><div class="d">${x[0]}</div><div class="dot"></div><div class="t"><b>${x[1]}</b><span>${x[2]}</span></div></div>`).join('');
 
 /* carousel */
